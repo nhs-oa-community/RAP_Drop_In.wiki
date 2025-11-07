@@ -37,7 +37,9 @@ Most guidance on code review available online refers to a formal process, often 
 
 Before the meeting: Share your code if it is available online. Otherwise, briefly outline the business need that your code addresses, any specific questions/issues that you would like to discuss.
 
-Suggested code walkthrough guidelines, for 25 minutes (you'd do this twice, alternating the roles of person A and person B with your buddy)
+## Suggested code walkthrough guidelines
+
+Suggest that you allocate 25 minutes (you'd do this twice, alternating the roles of person A and person B with your buddy)
 
 - Person A walks through their code, whilst screensharing.  (15 mins)
   - You don’t need to examine your code individually, line by line – focus on the main “steps” in the code and what they are doing. 
