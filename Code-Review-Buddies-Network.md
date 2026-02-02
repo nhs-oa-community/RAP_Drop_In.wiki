@@ -13,7 +13,7 @@ The intention of the Network is to help create connections between people workin
 
 # I've signed up! What happens next?
 
-The first round of the RAP Code Review Buddies Network will take place in January 2026. You will get an email to notify you of your buddy pairings in the week beginning 12th January.
+The first round of the RAP Code Review Buddies Network will take place in April 2026. You will get an email to notify you of your buddy pairings in the week beginning 6th April.
 
 # How much coding knowledge do I need?
 
