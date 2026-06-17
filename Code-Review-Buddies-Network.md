@@ -13,7 +13,7 @@ The intention of the Network is to help create connections between people workin
 
 # I've signed up! What happens next?
 
-The next round of the RAP Code Review Buddies Network will take place in April 2026. You will get an email to notify you of your buddy pairings in the week beginning 13th April.
+The next round of the RAP Code Review Buddies Network will take place in July 2026. You will get an email to notify you of your buddy pairings in the week beginning 6th July 2026.
 
 # How much coding knowledge do I need?
 
