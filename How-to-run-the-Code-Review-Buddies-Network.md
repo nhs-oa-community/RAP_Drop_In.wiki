@@ -10,8 +10,10 @@ You can mark participants as inactive by setting the value in the "active" colum
 
 # Participants info
 
-This is stored in a spreadsheet held on YiWen's OneDrive
+This is stored in a spreadsheet held on the Strategy Unit Data Science Team's Sharepoint site
 
 # How to run pairings
 
-Use https://github.com/The-Strategy-Unit/people-pairer. You will need all the past pairings from YiWen to do this
+Use https://github.com/The-Strategy-Unit/people-pairer. You will need all the past pairings and participant info referenced above to do this
+
+You can either send out the emails to pairs manually or use tools like https://github.com/[The-Strategy-Unit/rct_streamlit](https://github.com/The-Strategy-Unit/rct_streamlit)
