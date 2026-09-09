@@ -13,7 +13,7 @@ The intention of the Network is to help create connections between people workin
 
 # I've signed up! What happens next?
 
-The next round of the RAP Code Review Buddies Network will take place in July 2026. You will get an email to notify you of your buddy pairings in the week beginning 6th July 2026.
+The next round of the RAP Code Review Buddies Network will take place in October 2026. You will get an email to notify you of your buddy pairings in the week beginning 12th October 2026.
 
 # How much coding knowledge do I need?
 
@@ -56,8 +56,8 @@ Even if your partner has written in R, and you only code in Python, it can still
 
 # I need to pause or cease my involvement in the network
 
-Please contact the organisers via [Slack](nhsrcommunity.slack.com) (account required) or email.
+Please contact the organisers via [Slack](https://nhsoacommunity.slack.com/) (account required) or email.
 
 # My buddy hasn't replied! What should I do?
 
-Please let the organisers know via [Slack](nhsrcommunity.slack.com) (account required) or email - you will be allocated a new buddy.
+Please let the organisers know via [Slack](https://nhsoacommunity.slack.com/) (account required) or email - you will be allocated a new buddy.
